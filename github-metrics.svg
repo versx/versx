@@ -214,20 +214,20 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 18.3mb of code in 5641 edited files across 1233 commits</small>
+                <small>estimation from 18.2mb of code in 5540 edited files across 1213 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="281.74994992554144" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="281.74994992554144" y="0" width="57.710590917315706" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="339.46054084285714" y="0" width="46.75708130253585" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="386.217622145393" y="0" width="33.53931594902952" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="419.75693809442254" y="0" width="15.590627028983194" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="435.34756512340573" y="0" width="13.310681293246674" height="8" fill="#724b3b"/>
-                    <rect mask="url(#languages-bar)" x="448.6582464166524" y="0" width="8.118961431539265" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="456.77720784819167" y="0" width="3.222792151808341" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="282.33450639315157" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="282.33450639315157" y="0" width="58.32698394536347" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="340.6614903385151" y="0" width="47.2564825124115" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="387.91797285092656" y="0" width="33.89754136637265" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="421.8155142172992" y="0" width="13.452849498723522" height="8" fill="#724b3b"/>
+                    <rect mask="url(#languages-bar)" x="435.26836371602275" y="0" width="13.32621380396552" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="448.5945775199883" y="0" width="8.148208455516878" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="456.74278597550517" y="0" width="3.257214024494897" height="8" fill="#3178c6"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -256,15 +256,15 @@
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#e34c26" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                        </svg>
-                        HTML
-                    </div>
-                    <div class="field center no-wrap language">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#724b3b" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
                         Mustache
+                    </div>
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#e34c26" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        HTML
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -1452,7 +1452,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 22 Dec 2026, 04:18:22 (timezone America/Los_Angeles) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 22 Dec 2026, 11:44:57 (timezone America/Los_Angeles) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
